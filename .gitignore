@@ -1,0 +1,30 @@
+
+# Compiled Object files
+*.o
+*.obj
+
+# Precompiled Headers
+*.gch
+*.pch
+
+# Libraries
+*.lib
+*.a
+*.dy
+
+# Executables
+*.exe
+*.out
+*.app
+
+# Code::Blocks Project files (We only need source + CMakeLists.txt)
+*.layout
+*.depend
+bin/
+obj/
+
+# CMake build artifacts
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
